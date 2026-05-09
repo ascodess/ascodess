@@ -82,36 +82,8 @@ Features: Real-time predictions, statistical analysis, data visualizations
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ascodess&theme=material_palenight&hide_border=true&area=true)](https://github-readme-activity-graph.vercel.app/graph?username=ascodess&theme=material_palenight&hide_border=true&area=true)
 
-### Coding Time
 
-<div align="center">
 
-[![WakaTime](https://github-readme-stats.vercel.app/api/wakatime?username=ascodess&theme=material_palenight&hide_border=true)](https://wakatime.com/@ascodess)
-
-</div>
-
-> Requires a public WakaTime profile
-
-### Now Playing
-
-<div align="center">
-
-[![Spotify](https://novatorem.vercel.app/api/spotify)](https://open.spotify.com)
-
-</div>
-
-> Requires [Novatorem](https://github.com/novatorem/novatorem) setup
-
-### Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ascodess/ascodess/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ascodess/ascodess/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
 
 > Requires GitHub Actions setup
 
